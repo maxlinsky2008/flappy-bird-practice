@@ -1,0 +1,9 @@
+# Dependencies installed by npm
+node_modules
+
+# Production build output
+dist
+
+# Logs and OS junk
+*.log
+.DS_Store
